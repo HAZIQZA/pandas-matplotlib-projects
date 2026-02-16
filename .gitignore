@@ -1,0 +1,13 @@
+# ignore log files
+*.log
+
+# ignore build directory
+build/
+
+# ignore secrets
+.env
+access.log
+'Recording 2026-01-27 122748.mp4'
+
+# ignore python cache
+__pycache__/
